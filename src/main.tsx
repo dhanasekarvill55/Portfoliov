@@ -1,0 +1,21 @@
+import { StrictMode } from "react";
+import { createRoot } from "react-dom/client";
+import App from "./App";
+import "./index.css";
+
+// Get the root element
+const rootElement = document.getElementById("root");
+
+// Ensure the root element exists
+if (!rootElement) {
+  throw new Error(
+    "Root element not found. Make sure there is a div with id 'root' in your index.html",
+  );
+}
+
+// Create root and render app
+createRoot(rootElement).render(
+  <StrictMode>
+    <App />
+  </StrictMode>,
+);
